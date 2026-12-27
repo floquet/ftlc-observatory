@@ -1,0 +1,14 @@
+Sat Dec 26 20:48:07 MST 2026, [1m/home/dantopa/repos-isomer/github/ftlc-observatory/scripts/smoke-test.sh(B[m
+isomer
+/home/dantopa/repos-isomer/github/ftlc-observatory
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/ftlc-0.4.25-fi75b245z4iktaep44bjjnjpjjtubf2i/bin/ftlc
+ftlc 0.4.25 (x64-linux)
+e25c9f0607bf5edcc5347b7ca9f64c051edff881c563bbd8755e0c52fa835160  /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/ftlc-0.4.25-fi75b245z4iktaep44bjjnjpjjtubf2i/bin/ftlc
+=== C23 ===
+C23: 42
+PASS
+=== C++23 ===
+C++23: 49
+PASS
+All smoke tests passed.
+Sat Dec 26 20:48:07 MST 2026
