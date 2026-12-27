@@ -1,0 +1,46 @@
+ -   2ox6yd2  ftlc@0.4.25 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %cxx=gcc@16.2.0
+ -   ni7b2jr      ^compiler-wrapper@1.1.0 build_system=generic patches=043f0d5 platform=linux os=ubuntu26.04 target=ivybridge
+[+]  qhdgdwg      ^gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  y3eye3v          ^binutils@2.47~debuginfod+gas~gprofng~headers~interwork+ld~libiberty~lto~nls~pgo+plugins build_system=autotools compress_debug_sections=zlib libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  uy75axo              ^pkgconf@3.0.10 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  aw5z5sp          ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[+]  5v5rraa          ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  p5vtnwc              ^libiconv@1.18 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  6jfzsy7          ^gawk@5.4.1~nls build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  bw2niko              ^readline@8.3 build_system=autotools patches=21f0a03,72dee13,e273643 platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[e]  ig45adz          ^gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+[+]  hjqpck3          ^gcc-runtime@16.0.1 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[+]  uf7khoj          ^gmake@4.4.1~guile build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  zsyk4eq              ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[e]  ddalc2f              ^gcc@15.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+[+]  sz4fhdn              ^gcc-runtime@15.2.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[+]  j5ilhys          ^gmp@6.3.0+cxx build_system=autotools libs:=shared,static patches=28a6673 platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  hvjowdq              ^autoconf@2.73 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge
+[+]  gqiao7r              ^automake@1.20 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  jeoptkv              ^m4@1.4.21+sigsegv build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[e]  ky36uiq                  ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+[+]  yno6yxh                  ^libsigsegv@2.15 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  upuawfl          ^libtool@2.5.4 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  qxtkqjd              ^file@5.46+static build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  yea5yaw                  ^xz@5.8.3~pic build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  hgy5fds              ^findutils@4.10.0 build_system=autotools patches=440b954 platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  tjpodkb          ^mpc@1.4.1 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  d4bi65z          ^mpfr@4.2.2 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  4ttcie6              ^autoconf-archive@2024.10.16 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge
+[+]  zfcfv6p          ^perl@5.44.0+cpanm+opcode+open+shared+threads build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  zmwoqhb              ^berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  favg2ot              ^bzip2@1.0.8~debug~pic+shared build_system=generic platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  6n4kqod              ^gdbm@1.26 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  zwezrct              ^less@710 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@16.0.1
+[+]  mjzmypw          ^texinfo@7.3~xs build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@16.0.1
+[+]  o7j3ueh              ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  a2t2kzq                  ^libxml2@2.15.3+pic~python+shared build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  ukinbby                  ^tar@1.35 build_system=autotools patches=85cb6b4 zip=pigz platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  sdxxv3e                      ^pigz@2.8 build_system=makefile platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  jsaqbbv              ^ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches=7a351bc platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  3zibtrb                  ^pkgconf@2.5.1 build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c=gcc@15.2.0
+[+]  mkt5nvt          ^zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+[+]  6db64k5          ^zstd@1.5.7+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=ubuntu26.04 target=ivybridge %c,cxx=gcc@15.2.0
+ -   ynltrgr      ^gcc-runtime@16.2.0 build_system=generic platform=linux os=ubuntu26.04 target=ivybridge
+[e]  jhfwru7      ^glibc@2.43 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+
