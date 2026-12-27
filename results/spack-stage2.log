@@ -1,0 +1,6 @@
+[ ] bd4foe2 ftlc@0.4.25 staging (0s)
+[ ] bd4foe2 ftlc@0.4.25 bootstrap_stage0 (0s)
+[ ] bd4foe2 ftlc@0.4.25 bootstrap_stage1 (2m06s)
+[ ] bd4foe2 ftlc@0.4.25 train (2m19s)
+[ ] bd4foe2 ftlc@0.4.25 bootstrap_stage2 (2m21s)
+[ ] bd4foe2 ftlc@0.4.25 stopped after bootstrap_stage2 (2m24s)
