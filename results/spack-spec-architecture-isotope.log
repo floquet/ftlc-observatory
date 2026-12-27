@@ -1,0 +1,4 @@
+==> Error: failed to concretize `ftlc@0.4.25 %cxx=gcc@16.2.0` for the following reasons:
+       1. ftlc: FTLC requires x86-64-v3 or newer on Linux
+  Analyzing the cause of the failure, this may take a moment...
+==> No additional error causes discovered

@@ -1,0 +1,4 @@
+==> Error: failed to concretize `ftlc@0.4.25 %cxx=gcc@16.2.0` for the following reasons:
+       1. ftlc: FTLC requires Linux and an x86-64-v3 CPU (AVX2, BMI2; Intel Haswell, AMD Excavator, or newer). See https://github.com/rysana-os/ftlc/blob/0.4.25/docs/install.md
+  Analyzing the cause of the failure, this may take a moment...
+==> No additional error causes discovered
