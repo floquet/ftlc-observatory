@@ -1,0 +1,55 @@
+ -   ltzvzbo  ftlc@0.4.25 build_system=generic platform=linux os=ubuntu26.04 target=skylake %cxx=gcc@16.2.0
+[+]  tmy7unx      ^compiler-wrapper@1.1.0 build_system=generic patches=043f0d5 platform=linux os=ubuntu26.04 target=skylake
+[+]  ygaqcmp      ^gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~lto~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.2.0
+[+]  qzsyhz7          ^binutils@2.47~debuginfod+gas~gprofng~headers~interwork+ld~libiberty~lto~nls~pgo+plugins build_system=autotools compress_debug_sections=zlib libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  cpibo47              ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+[e]  nfczfqn              ^gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+[+]  ucq2opi              ^gcc-runtime@16.0.1 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+[+]  34zvrca              ^pkgconf@2.5.1 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  w2zh6ld              ^zstd@1.5.7+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  mvnpzo2          ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  d6wl25m              ^libiconv@1.18 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  hg4y7as          ^gawk@5.4.2~nls build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.2.0
+[+]  wnfh5ol              ^readline@8.3 build_system=autotools patches=21f0a03,72dee13,e273643 platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  qlp4wxg          ^gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  wumlm4t              ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+[+]  ypkooxc              ^gawk@5.4.0~nls build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  lbcparb              ^gcc-runtime@16.0.1 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+[+]  u7evi4l              ^libtool@2.5.4 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  syauj64                  ^file@5.46+static build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  pf4bowo              ^texinfo@7.2~xs build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  ealyx2u                  ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  ia5kd4w                      ^tar@1.35 build_system=autotools patches=85cb6b4 zip=pigz platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  ytzqcgg          ^gcc-runtime@16.2.0 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+[+]  mkyma54          ^gmake@4.4.1~guile build_system=generic platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  pjr55vx          ^gmp@6.3.0+cxx build_system=autotools libs:=shared,static patches=28a6673 platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  ia6hb3y              ^autoconf@2.72 build_system=autotools platform=linux os=ubuntu26.04 target=skylake
+[+]  i7dnqmc              ^automake@1.18.1 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  qxobt7d              ^m4@1.4.21+sigsegv build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  gvnb75a                  ^libsigsegv@2.15 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  u4dpvdu          ^libtool@2.5.4 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.2.0
+[+]  4ftonab              ^file@5.48+static build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.2.0
+[+]  q4uwtmj                  ^xz@5.8.3~pic build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  jplcnbx              ^findutils@4.10.0 build_system=autotools patches=440b954 platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  twiarvk          ^mpc@1.4.1 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  ut7pifr          ^mpfr@4.2.2 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  bu3me62              ^autoconf-archive@2024.10.16 build_system=autotools platform=linux os=ubuntu26.04 target=skylake
+[+]  zbm4yle          ^perl@5.42.2+cpanm+opcode+open+shared+threads build_system=generic platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  cln4oj7              ^berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  xzmtpbi              ^bzip2@1.0.8~debug~pic+shared build_system=generic platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  jjakei6              ^gdbm@1.26 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  wlxcvxy              ^less@692 build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  w2xuv6w          ^texinfo@7.3~xs build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.2.0
+[+]  7eviyet              ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@14.4.0
+[+]  xxvyu2y                  ^libxml2@2.15.3+pic~python+shared build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  ycro4yu                  ^tar@1.35 build_system=autotools patches=85cb6b4 zip=pigz platform=linux os=ubuntu26.04 target=skylake %c=gcc@14.4.0
+[+]  6varkyr                      ^pigz@2.8 build_system=makefile platform=linux os=ubuntu26.04 target=skylake %c=gcc@16.0.1
+[+]  7f54yir              ^ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches=7a351bc platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  k4azvsx          ^zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  eta2rbv          ^zstd@1.6.0+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=ubuntu26.04 target=skylake %c=gcc@14.4.0
+[+]  34s44gy              ^compiler-wrapper@1.1.0 build_system=generic patches=043f0d5 platform=linux os=ubuntu26.04 target=skylake
+[+]  nzttac4              ^gcc@14.4.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' patches=8b79314 platform=linux os=ubuntu26.04 target=skylake %c,cxx=gcc@16.0.1
+[+]  mndcset              ^gcc-runtime@16.2.0 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+ -   pgrvhsj      ^gcc-runtime@16.2.0 build_system=generic platform=linux os=ubuntu26.04 target=skylake
+[e]  ublhg65      ^glibc@2.43 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+

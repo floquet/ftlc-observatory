@@ -1,0 +1,8 @@
+Sat Dec 26 20:15:14 MST 2026
+isotone
+linux-ubuntu26.04-skylake
+-- linux-ubuntu26.04-skylake / %cxx=gcc@16.2.0 ------------------
+ltzvzbo ftlc@0.4.25 build_system=generic
+-rwxr-xr-x 1 dantopa dantopa 27M Dec 26 20:13 /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/ftlc-0.4.25-ltzvzbo7bxoiinpb756vus363wj2bb7n/bin/ftlc
+ftlc 0.4.25 (x64-linux)
+e25c9f0607bf5edcc5347b7ca9f64c051edff881c563bbd8755e0c52fa835160  /home/dantopa/spacktivity/spack-isotone/opt/spack/linux-skylake/ftlc-0.4.25-ltzvzbo7bxoiinpb756vus363wj2bb7n/bin/ftlc
