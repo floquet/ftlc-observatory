@@ -1,0 +1,44 @@
+ -   fi75b24  ftlc@0.4.25 build_system=generic platform=linux os=ubuntu26.04 target=alderlake %cxx=gcc@16.2.0
+[+]  lc3o66n      ^compiler-wrapper@1.1.0 build_system=generic patches=043f0d5 platform=linux os=ubuntu26.04 target=alderlake
+[+]  qvyh772      ^gcc@16.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  hpansju          ^binutils@2.47~debuginfod+gas~gprofng~headers~interwork+ld~libiberty~lto~nls~pgo+plugins build_system=autotools compress_debug_sections=zlib libs:=shared,static platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  bfhyekd              ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=alderlake
+[+]  fcbx6gz              ^gcc-runtime@15.2.0 build_system=generic platform=linux os=ubuntu26.04 target=alderlake
+[+]  j67midl              ^pkgconf@2.5.1 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  dm35jne          ^compiler-wrapper@1.1.0 build_system=generic platform=linux os=ubuntu26.04 target=alderlake
+[+]  oe22oaz          ^diffutils@3.12 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  q5femya              ^libiconv@1.18 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  nbqjrek          ^gawk@5.4.0~nls build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  ijlhw46              ^readline@8.3 build_system=autotools patches=21f0a03,72dee13,e273643 platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[e]  q7vwbgr          ^gcc@15.2.0+binutils+bootstrap+futex~graphite+libsanitizer~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=RelWithDebInfo languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+[+]  vtyqdfh          ^gcc-runtime@15.2.0 build_system=generic platform=linux os=ubuntu26.04 target=alderlake
+[e]  ublhg65          ^glibc@2.43 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+[+]  gwgatct          ^gmake@4.4.1~guile build_system=generic platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  ez2ofto          ^gmp@6.3.0+cxx build_system=autotools libs:=shared,static patches=28a6673 platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  zkk4uz7              ^autoconf@2.72 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake
+[+]  3u6tgai              ^automake@1.18.1 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  eywu6vp              ^m4@1.4.21+sigsegv build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  xygexvj                  ^libsigsegv@2.15 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  l4qvgd4          ^libtool@2.5.4 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  7ad2oyp              ^file@5.46+static build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  55huk62                  ^xz@5.8.3~pic build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  7douekk              ^findutils@4.10.0 build_system=autotools patches=440b954 platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  fq7zuqp          ^mpc@1.4.1 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  ftp2dep          ^mpfr@4.2.2 build_system=autotools libs:=shared,static platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  ayzlcmd              ^autoconf-archive@2024.10.16 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake
+[+]  kvnbor2          ^perl@5.42.2+cpanm+opcode+open+shared+threads build_system=generic platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  6qpw7a3              ^berkeley-db@18.1.40+cxx~docs+stl build_system=autotools patches=26090f4,b231fcc platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  zobujap              ^bzip2@1.0.8~debug~pic+shared build_system=generic platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  omwqp3w              ^gdbm@1.26 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  cszqcnt              ^less@692 build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  sek6ejm          ^texinfo@7.2~xs build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  gqifhki              ^gettext@1.0+bzip2+curses+git~libunistring+libxml2+pic+shared+tar+xz build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  ldwalog                  ^libxml2@2.15.3+pic~python+shared build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  ycreyza                  ^tar@1.35 build_system=autotools zip=pigz platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  irsgnee                      ^pigz@2.8 build_system=makefile platform=linux os=ubuntu26.04 target=alderlake %c=gcc@15.2.0
+[+]  ysmg62s              ^ncurses@6.6~symlinks+termlib abi=none build_system=autotools patches=7a351bc platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  redqgkv          ^zlib-ng@2.3.3+compat+new_strategies+opt+pic+shared build_system=autotools platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+[+]  mcgr6ra          ^zstd@1.5.7+programs build_system=makefile compression:=none libs:=shared,static platform=linux os=ubuntu26.04 target=alderlake %c,cxx=gcc@15.2.0
+ -   nyxpnnc      ^gcc-runtime@16.2.0 build_system=generic platform=linux os=ubuntu26.04 target=alderlake
+[e]  qzfxivv      ^glibc@2.43 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+
