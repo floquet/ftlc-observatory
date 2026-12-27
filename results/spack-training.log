@@ -1,0 +1,5 @@
+[ ] ucdnvku ftlc@0.4.25 staging (0s)
+[ ] ucdnvku ftlc@0.4.25 bootstrap_stage0 (0s)
+[ ] ucdnvku ftlc@0.4.25 bootstrap_stage1 (1m59s)
+[ ] ucdnvku ftlc@0.4.25 train (2m13s)
+[ ] ucdnvku ftlc@0.4.25 stopped after train (2m15s)
