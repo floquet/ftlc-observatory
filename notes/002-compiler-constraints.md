@@ -155,3 +155,21 @@ Commit it.
 Establish a foothold. Expand through evidence.
 
 Crawl before walking.
+
+## Experiment 4: fresh automatic compiler selection
+
+    spack spec --fresh -Il ftlc@0.4.25
+
+Result:
+
+    -   7wmzqbk ftlc@0.4.25 %cxx=gcc@16.0.1
+    [e] 5ehc5vo gcc@16.0.1
+
+The concretizer independently selected an external GCC
+compiler satisfying the declared requirement.
+
+Fresh automatic compiler selection succeeded.
+
+Neither fresh FTLC specification has been built yet.
+
+Declare requirements, not implementation decisions.

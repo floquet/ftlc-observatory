@@ -1,0 +1,6 @@
+ -   7wmzqbk  ftlc@0.4.25 build_system=generic platform=linux os=ubuntu26.04 target=alderlake %cxx=gcc@16.0.1
+[+]  lc3o66n      ^compiler-wrapper@1.1.0 build_system=generic patches=043f0d5 platform=linux os=ubuntu26.04 target=alderlake
+[e]  5ehc5vo      ^gcc@16.0.1+binutils+bootstrap+futex~graphite+libsanitizer~lto~mold~nvptx~piclibs~profiled~strip build_system=autotools build_type=Release languages:='c,c++,fortran' platform=linux os=ubuntu26.04 target=x86_64
+ -   nidqwdk      ^gcc-runtime@16.0.1 build_system=generic platform=linux os=ubuntu26.04 target=alderlake
+[e]  qzfxivv      ^glibc@2.43 build_system=autotools platform=linux os=ubuntu26.04 target=x86_64
+
