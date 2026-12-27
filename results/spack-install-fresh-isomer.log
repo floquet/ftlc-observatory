@@ -1,0 +1,7 @@
+isomer
+linux-ubuntu26.04-alderlake
+-- linux-ubuntu26.04-alderlake / %cxx=gcc@16.2.0 ----------------
+fi75b24 ftlc@0.4.25 build_system=generic
+-rwxr-xr-x 1 dantopa dantopa 27M Dec 26 19:43 /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/ftlc-0.4.25-fi75b245z4iktaep44bjjnjpjjtubf2i/bin/ftlc
+ftlc 0.4.25 (x64-linux)
+e25c9f0607bf5edcc5347b7ca9f64c051edff881c563bbd8755e0c52fa835160  /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/ftlc-0.4.25-fi75b245z4iktaep44bjjnjpjjtubf2i/bin/ftlc
