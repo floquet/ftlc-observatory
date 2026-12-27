@@ -1,0 +1,142 @@
+Sat Dec 26 17:47:13 MST 2026, [1m/home/dantopa/repos-isomer/github/ftlc-observatory/scripts/bootstrap-training.sh(B[m
+isomer
+/home/dantopa/repos-isomer/github/ftlc
+-rwxrwxr-x 1 dantopa dantopa 25M Dec 26 17:42 /home/dantopa/repos-isomer/github/ftlc/build/stage1
+a7a3e5bc07908e413acd4fbe839fee7104a55b9b7e590a0f4f51513bebdbb09e  /home/dantopa/repos-isomer/github/ftlc/build/stage1
+9100b97 ftlc 0.4.25
+Create runtime training directory
+Training   1: -O0 src/tools/train/app.c
+Training   2: -O3 src/tools/train/app.c
+Training   3: -O0 src/tools/train/cleanup.c
+Training   4: -O3 src/tools/train/cleanup.c
+Training   5: -O0 src/tools/train/files.c
+Training   6: -O3 src/tools/train/files.c
+Training   7: -O0 src/tools/train/hello.c
+Training   8: -O3 src/tools/train/hello.c
+Training   9: -O0 src/tools/train/ints.c
+Training  10: -O3 src/tools/train/ints.c
+Training  11: -O0 src/tools/train/mapped.c
+Training  12: -O3 src/tools/train/mapped.c
+Training  13: -O0 src/tools/train/math.c
+Training  14: -O3 src/tools/train/math.c
+Training  15: -O0 src/tools/train/memory.c
+Training  16: -O3 src/tools/train/memory.c
+Training  17: -O0 src/tools/train/posix.c
+Training  18: -O3 src/tools/train/posix.c
+Training  19: -O0 src/tools/train/printf.c
+Training  20: -O3 src/tools/train/printf.c
+Training  21: -O0 src/tools/train/simd.c
+Training  22: -O3 src/tools/train/simd.c
+Training  23: -O0 src/tools/train/stdin_threads.c
+Training  24: -O3 src/tools/train/stdin_threads.c
+Training  25: -O0 src/tools/train/stdlib.c
+Training  26: -O3 src/tools/train/stdlib.c
+Training  27: -O0 src/tools/train/text.c
+Training  28: -O3 src/tools/train/text.c
+Training  29: -O0 src/tools/train/threads.c
+Training  30: -O3 src/tools/train/threads.c
+Training  31: -O0 src/tools/train/time.c
+Training  32: -O3 src/tools/train/time.c
+Training  33: -O0 src/tools/train/timestr.c
+Training  34: -O3 src/tools/train/timestr.c
+Training  35: -O0 src/tools/train/usage.c
+Training  36: -O3 src/tools/train/usage.c
+Training  37: -O0 src/tools/train/algorithms_catch.cpp
+Training  38: -O3 src/tools/train/algorithms_catch.cpp
+Training  39: -O0 src/tools/train/algorithms.cpp
+Training  40: -O3 src/tools/train/algorithms.cpp
+Training  41: -O0 src/tools/train/aligned.cpp
+Training  42: -O3 src/tools/train/aligned.cpp
+Training  43: -O0 src/tools/train/all_headers.cpp
+Training  44: -O3 src/tools/train/all_headers.cpp
+Training  45: -O0 src/tools/train/app.cpp
+Training  46: -O3 src/tools/train/app.cpp
+Training  47: -O0 src/tools/train/args.cpp
+Training  48: -O3 src/tools/train/args.cpp
+Training  49: -O0 src/tools/train/cfiles.cpp
+Training  50: -O3 src/tools/train/cfiles.cpp
+Training  51: -O0 src/tools/train/charconv.cpp
+Training  52: -O3 src/tools/train/charconv.cpp
+Training  53: -O0 src/tools/train/chrono_fmt.cpp
+Training  54: -O3 src/tools/train/chrono_fmt.cpp
+Training  55: -O0 src/tools/train/classes.cpp
+Training  56: -O3 src/tools/train/classes.cpp
+Training  57: -O0 src/tools/train/containers.cpp
+Training  58: -O3 src/tools/train/containers.cpp
+Training  59: -O0 src/tools/train/cstdio.cpp
+Training  60: -O3 src/tools/train/cstdio.cpp
+Training  61: -O0 src/tools/train/exceptions.cpp
+Training  62: -O3 src/tools/train/exceptions.cpp
+Training  63: -O0 src/tools/train/files.cpp
+Training  64: -O3 src/tools/train/files.cpp
+Training  65: -O0 src/tools/train/fmt_all.cpp
+Training  66: -O3 src/tools/train/fmt_all.cpp
+Training  67: -O0 src/tools/train/fmt_float.cpp
+Training  68: -O3 src/tools/train/fmt_float.cpp
+Training  69: -O0 src/tools/train/format.cpp
+Training  70: -O3 src/tools/train/format.cpp
+Training  71: -O0 src/tools/train/fs.cpp
+Training  72: -O3 src/tools/train/fs.cpp
+Training  73: -O0 src/tools/train/hello.cpp
+Training  74: -O3 src/tools/train/hello.cpp
+Training  75: -O0 src/tools/train/modern.cpp
+Training  76: -O3 src/tools/train/modern.cpp
+Training  77: -O0 src/tools/train/options.cpp
+Training  78: -O3 src/tools/train/options.cpp
+Training  79: -O0 src/tools/train/options_threads.cpp
+Training  80: -O3 src/tools/train/options_threads.cpp
+Training  81: -O0 src/tools/train/print_threads.cpp
+Training  82: -O3 src/tools/train/print_threads.cpp
+Training  83: -O0 src/tools/train/regex_exc.cpp
+Training  84: -O3 src/tools/train/regex_exc.cpp
+Training  85: -O0 src/tools/train/registry.cpp
+Training  86: -O3 src/tools/train/registry.cpp
+Training  87: -O0 src/tools/train/registry_noexc.cpp
+Training  88: -O3 src/tools/train/registry_noexc.cpp
+Training  89: -O0 src/tools/train/registry_threads.cpp
+Training  90: -O3 src/tools/train/registry_threads.cpp
+Training  91: -O0 src/tools/train/simd.cpp
+Training  92: -O3 src/tools/train/simd.cpp
+Training  93: -O0 src/tools/train/sorts.cpp
+Training  94: -O3 src/tools/train/sorts.cpp
+Training  95: -O0 src/tools/train/strings.cpp
+Training  96: -O3 src/tools/train/strings.cpp
+Training  97: -O0 src/tools/train/tool.cpp
+Training  98: -O3 src/tools/train/tool.cpp
+Training  99: -O0 src/tools/train/usage.cpp
+Training 100: -O3 src/tools/train/usage.cpp
+Training 101: -O0 src/tools/train/wide.cpp
+Training 102: -O3 src/tools/train/wide.cpp
+Generate embedded runtime cache
+rtmemo: 2889 functions (1528 codes, 1220616 bytes; 0 keys with two codes left out)
+
+Training compilations: 102
+91M	build/rtmemo
+-rw-rw-r-- 1 dantopa dantopa 4.3M Dec 26 17:47 build/gen/rtmemo.inc
+58681311253074b74e6428cb6318beaca860ce1d22c395f6dde0d1bbc43147e4  build/gen/rtmemo.inc
+
+Total elapsed time: 2 seconds
+Sat Dec 26 17:47:15 MST 2026
+	Command being timed: "./scripts/bootstrap-training.sh"
+	User time (seconds): 3.62
+	System time (seconds): 3.41
+	Percent of CPU this job got: 295%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 123064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 25
+	Minor (reclaiming a frame) page faults: 103258
+	Voluntary context switches: 20759
+	Involuntary context switches: 263
+	Swaps: 0
+	File system inputs: 3616
+	File system outputs: 190352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

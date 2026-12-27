@@ -1,0 +1,37 @@
+Sat Dec 26 17:48:22 MST 2026, [1m/home/dantopa/repos-isomer/github/ftlc-observatory/scripts/bootstrap-stage2.sh(B[m
+isomer
+/home/dantopa/repos-isomer/github/ftlc
+-rwxrwxr-x 1 dantopa dantopa 25M Dec 26 17:42 build/stage1
+a7a3e5bc07908e413acd4fbe839fee7104a55b9b7e590a0f4f51513bebdbb09e  build/stage1
+9100b97 ftlc 0.4.25
+-DFTLC_RTMEMO_IMAGE=58681311253074b74e6428cb6318beaca860ce1d22c395f6dde0d1bbc43147e4
+Build stage2
+	Command being timed: "build/stage1 -std=c++23 -O3 -Wall -Wextra -Wno-unused-parameter -DFTLC_RTMEMO_IMAGE=58681311253074b74e6428cb6318beaca860ce1d22c395f6dde0d1bbc43147e4 -Isrc -Ibuild/gen src/unity.cpp -static -o build/stage2"
+	User time (seconds): 15.61
+	System time (seconds): 6.38
+	Percent of CPU this job got: 606%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1651304
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 483164
+	Voluntary context switches: 4084
+	Involuntary context switches: 2852
+	Swaps: 0
+	File system inputs: 25648
+	File system outputs: 53400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Stage 2 bootstrap complete
+-rwxrwxr-x 1 dantopa dantopa 27M Dec 26 17:48 build/stage2
+e25c9f0607bf5edcc5347b7ca9f64c051edff881c563bbd8755e0c52fa835160  build/stage2
+
+Total elapsed time: 4 seconds
+Sat Dec 26 17:48:26 MST 2026
