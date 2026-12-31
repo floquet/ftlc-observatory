@@ -1,0 +1,54 @@
+Wed Dec 30 23:19:04 MST 2026, [1m/home/dantopa/repos-isomer/github/ftlc-observatory/scripts/bootstrap-stage0.sh(B[m
+isomer
+/home/dantopa/repos-isomer/github/ftlc
+/usr/bin/g++-14
+g++-14 (Ubuntu 14.3.0-14ubuntu1.1) 14.3.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+9100b97 ftlc 0.4.25
+mkdir -p build/gen
+Build mkembed
+Generate embedded source
+Build mkimage
+Generate library image
+Build stage0
+In file included from src/unity.cpp:19:
+src/front/sema_library.cpp: In lambda function:
+src/front/sema_library.cpp:4561:97: internal compiler error: Segmentation fault
+ 4561 |             if (a->kind != TypeKind::Ptr && a->kind != TypeKind::Array) return !top || same_type(a, b);
+      |                                                                                        ~~~~~~~~~^~~~~~
+0x70993f245d0f ???
+	./signal/../sysdeps/unix/sysv/linux/x86_64/libc_sigaction.c:0
+0x70993f22a600 __libc_start_call_main
+	../sysdeps/nptl/libc_start_call_main.h:59
+0x70993f22a717 __libc_start_main_impl
+	../csu/libc-start.c:360
+Please submit a full bug report, with preprocessed source (by using -freport-bug).
+Please include the complete backtrace with any bug report.
+See <file:///usr/share/doc/gcc-14/README.Bugs> for instructions.
+Command exited with non-zero status 1
+	Command being timed: "/usr/bin/g++-14 -std=c++23 -O0 -pthread -w -Isrc -Ibuild/gen src/unity.cpp -o build/stage0"
+	User time (seconds): 3.79
+	System time (seconds): 0.39
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 837436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 249892
+	Voluntary context switches: 55
+	Involuntary context switches: 510
+	Swaps: 0
+	File system inputs: 8112
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
